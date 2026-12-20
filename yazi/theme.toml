@@ -1,0 +1,70 @@
+[mgr]
+cwd           = { fg = "#8a8a84" }
+find_keyword  = { fg = "#e0a060", bold = true }
+find_position = { fg = "#e0a060", bg = "reset" }
+symlink_target = { italic = true }
+
+border_symbol = "│"
+border_style  = { fg = "#3c3c3a" }
+
+marker_copied   = { fg = "#8aab8a", bg = "#8aab8a" }
+marker_cut      = { fg = "#e06060", bg = "#e06060" }
+marker_marked   = { fg = "#d6d6ce", bg = "#d6d6ce" }
+marker_selected = { fg = "#e0a060", bg = "#e0a060" }
+
+count_copied   = { fg = "#111111", bg = "#8aab8a" }
+count_cut      = { fg = "#111111", bg = "#e06060" }
+count_selected = { fg = "#111111", bg = "#e0a060" }
+
+[indicator]
+current = { fg = "#111111", bg = "#d6d6ce" }
+preview = { underline = true }
+padding = { open = "█", close = "█" }
+
+[tabs]
+active   = { fg = "#111111", bg = "#d6d6ce", bold = true }
+inactive = { fg = "#8a8a84", bg = "#1b1b1b" }
+
+[mode]
+normal_main = { fg = "#111111", bg = "#d6d6ce", bold = true }
+normal_alt  = { fg = "#d6d6ce", bg = "#1b1b1b" }
+select_main = { fg = "#111111", bg = "#8aab8a", bold = true }
+select_alt  = { fg = "#8aab8a", bg = "#1b1b1b" }
+unset_main  = { fg = "#111111", bg = "#e06060", bold = true }
+unset_alt   = { fg = "#e06060", bg = "#1b1b1b" }
+
+[status]
+overall   = { fg = "#8a8a84", bg = "#1b1b1b" }
+sep_left  = { open = "", close = "" }
+sep_right = { open = "", close = "" }
+perm_type  = { fg = "#8a8a84" }
+perm_read  = { fg = "#d6d6ce" }
+perm_write = { fg = "#e0a060" }
+perm_exec  = { fg = "#8aab8a" }
+perm_sep   = { fg = "#3c3c3a" }
+
+[input]
+border = { fg = "#8a8a84" }
+
+[pick]
+border = { fg = "#8a8a84" }
+
+[confirm]
+border = { fg = "#8a8a84" }
+
+[cmp]
+border = { fg = "#8a8a84" }
+
+[filetype]
+rules = [
+  { url = "*/", fg = "#ffffff", bold = true },
+  { mime = "image/*", fg = "#c9b27c" },
+  { mime = "video/*", fg = "#c9b27c" },
+  { mime = "audio/*", fg = "#c9b27c" },
+  { mime = "application/zip", fg = "#c47a7a" },
+  { mime = "application/gzip", fg = "#c47a7a" },
+  { mime = "application/x-tar", fg = "#c47a7a" },
+  { mime = "application/x-7z-compressed", fg = "#c47a7a" },
+  { mime = "application/pdf", fg = "#7fa0b8" },
+  { url = "*", fg = "#d6d6ce" },
+]

@@ -1,0 +1,27 @@
+# destino: ~/.config/yazi/keymap.toml
+# prepend_keymap vence os padrões; os padrões já são estilo vim (h j k l, gg, G, /, n, d, y, p...)
+
+[[mgr.prepend_keymap]]
+on   = "l"
+run  = "plugin smart-enter"
+desc = "Entrar na pasta ou abrir o arquivo"
+
+[[mgr.prepend_keymap]]
+on   = "<Enter>"
+run  = "plugin smart-enter"
+desc = "Entrar na pasta ou abrir o arquivo"
+
+[[mgr.prepend_keymap]]
+on   = "T"
+run  = "plugin toggle-pane -- max-preview"
+desc = "Maximizar/restaurar o preview"
+
+[[mgr.prepend_keymap]]
+on   = "F"
+run  = "plugin smart-filter"
+desc = "Filtro inteligente (entra sozinho quando sobra 1 pasta)"
+
+[[mgr.prepend_keymap]]
+on   = ["c", "m"]
+run  = "plugin chmod"
+desc = "Alterar permissões (chmod)"
